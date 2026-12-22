@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de capacitación en realidad virtual para Basso S.A.</title>
+<meta name="claude:search" content="Presentación web de una propuesta de capacitación en realidad virtual para visores Meta Quest. Once diapositivas que se recorren con flechas o botones: alcance, menú de inicio, actividades de ejemplo, equipo, tiempos y costo. Estilo azul oscuro con acento naranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12263A;--light:#F6F4EF;--orange:#F28C28;--eyebrow:#A84F00;--body:#4A5568;--soft:#C9D3DF;--k:1}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0B1824;font-family:'Inter',Arial,sans-serif}
+#deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth}
+.slide{position:relative;flex:0 0 100vw;width:100vw;height:100vh;scroll-snap-align:start;overflow:hidden;background:var(--light);color:var(--navy)}
+.slide.dark{background:var(--navy);color:var(--light)}
+.slide.accent{background:var(--orange);color:var(--navy)}
+.s{position:absolute;left:50%;top:50%;width:1920px;height:1080px;padding:128px;display:flex;flex-direction:column;gap:32px;transform:translate(-50%,-50%) scale(var(--k));transform-origin:center}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0;font-weight:700}
+h1{font-size:96px;line-height:1.05}
+h2{font-size:64px;line-height:1.1}
+h3{font-size:40px;line-height:1.15;font-weight:600}
+p{margin:0;font-size:30px;line-height:1.4;color:var(--body)}
+.dark p{color:var(--soft)}
+.accent p{color:var(--navy)}
+ul{margin:0;padding-left:40px;font-size:30px;line-height:1.4;color:var(--body)}
+.dark ul{color:var(--soft)}
+li{margin-bottom:16px}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--eyebrow)}
+.dark .eyebrow{color:var(--orange)}
+.accent .eyebrow{color:var(--navy)}
+.note{font-size:24px}
+.row{display:flex;gap:64px;flex:1}
+.col{display:flex;flex-direction:column;gap:24px;flex:1;justify-content:center}
+.card{background:#fff;border-radius:20px;padding:32px;border-left:8px solid var(--orange);display:flex;flex-direction:column;gap:12px;flex:1}
+.dark .card{background:#1C3752}
+.card h3{font-size:30px}
+.card p{font-size:24px}
+.col .card{flex:0 0 auto}
+.gif{border:3px dashed var(--orange);border-radius:24px;background:var(--navy);color:var(--soft);display:flex;align-items:center;justify-content:center;text-align:center;padding:32px;font-size:30px;line-height:1.4;flex:1;overflow:hidden}
+.gif img{max-width:100%;max-height:100%;border-radius:16px}
+.dark .gif{background:#0B1824}
+.cards{display:flex;gap:32px;flex:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;flex:1}
+.stage{background:#fff;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:16px;flex:1}
+.stage .big{font-family:'Space Grotesk',Arial,sans-serif;font-size:96px;font-weight:700;color:var(--eyebrow);line-height:1.1}
+.bar{width:160px;height:12px;background:var(--orange);border-radius:6px}
+table{border-collapse:collapse;width:100%}
+th,td{font-size:30px;padding:20px 24px;text-align:left;border-bottom:2px solid var(--navy)}
+th{font-weight:600}.amount{text-align:right}
+tr.total td{font-weight:600;border-bottom:none}
+.spacer{flex:1}
+#ui{position:fixed;left:0;right:0;bottom:12px;display:flex;justify-content:center;align-items:center;gap:16px;pointer-events:none;z-index:5}
+#ui button,#ui span{pointer-events:auto;font:600 14px Inter,Arial,sans-serif;color:#fff;background:rgba(18,38,58,.78);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px}
+#ui button{cursor:pointer}
+#ui button:hover{background:#12263A}
+@media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<section class="slide dark"><div class="s">
+<div class="bar"></div>
+<div class="spacer"></div>
+<p class="eyebrow">Propuesta</p>
+<h1>Capacitación en realidad virtual para Basso S.A.</h1>
+<p>Austin Ham</p>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Alcance del proyecto</p>
+<h2>Una experiencia de realidad virtual dirigida a un área de Basso</h2>
+<p>Diseño de una experiencia interactiva para visores Meta Quest, por ejemplo para seguridad o ambiente. En dos partes se muestran incumplimientos y el personal debe identificarlos y corregirlos dentro del tiempo elegido.</p>
+<div class="cards">
+<div class="card"><h3>Menú de inicio</h3><p>Pedestal, botón de inicio, selector de tiempo y tutorial.</p></div>
+<div class="card"><h3>Dos partes</h3><p>Dos salas donde el participante identifica y corrige incumplimientos.</p></div>
+<div class="card"><h3>Tres actividades por parte</h3><p>Seis actividades en total, definidas con el área elegida.</p></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Menú de inicio</p>
+<h2>Una sala con pedestal y un botón para empezar</h2>
+<div class="row">
+<div class="col"><ul>
+<li>Pedestal con el botón de inicio.</li>
+<li>Panel para elegir el tiempo: 3 minutos, 5 minutos o libre.</li>
+<li>Tablero con el tutorial.</li>
+</ul></div>
+<div class="gif" id="gif-menu">GIF: menú de inicio</div>
+</div>
+</div></section>
+
+<section class="slide dark"><div class="s">
+<p class="eyebrow">Cómo se usa</p>
+<h2>Interacción simple, con rayo desde el control</h2>
+<div class="row">
+<div class="card"><h3>Durante la experiencia</h3><ul>
+<li>Se señala, se agarra y se empuja con el rayo.</li>
+<li>Guía visual en el destino de cada objeto.</li>
+<li>Sonido de acierto y de error.</li>
+<li>Lista de tareas en el antebrazo y reloj de pared.</li>
+</ul></div>
+<div class="card"><h3>Al terminar</h3><ul>
+<li>Mensaje según lo identificado.</li>
+<li>Resultado con aciertos y tiempo.</li>
+<li>Reinicio automático para el siguiente usuario.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Actividades · ejemplo de seguridad</p>
+<h2>Parte 1</h2>
+<div class="row">
+<div class="col">
+<div class="card"><h3>Pasillo obstruido con cajas y herramientas</h3><p>Corrección: se agarran y se llevan a su lugar.</p></div>
+<div class="card"><h3>Pérdida de aceite en el piso</h3><p>Corrección: se señala con el rayo y se limpia.</p></div>
+<div class="card"><h3>Guarda de máquina abierta</h3><p>Corrección: se cierra empujándola con el rayo.</p></div>
+</div>
+<div class="gif" id="gif-parte1">GIF: Parte 1</div>
+</div>
+<p class="note">Las actividades definitivas se acuerdan con Basso en el relevamiento.</p>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Actividades · ejemplo de seguridad</p>
+<h2>Parte 2</h2>
+<div class="row">
+<div class="col">
+<div class="card"><h3>Tablero eléctrico abierto</h3><p>Corrección: se cierra empujando la puerta con el rayo.</p></div>
+<div class="card"><h3>Extintor fuera de su soporte</h3><p>Corrección: se agarra y se lleva a su soporte.</p></div>
+<div class="card"><h3>Casco y anteojos fuera de su lugar</h3><p>Corrección: se agarran y se llevan al estante de elementos de protección.</p></div>
+</div>
+<div class="gif" id="gif-parte2">GIF: Parte 2</div>
+</div>
+<p class="note">Para otra área (por ejemplo ambiente) se mantiene la misma estructura con sus propias situaciones.</p>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Elementos incluidos</p>
+<h2>Qué incluye el proyecto</h2>
+<div class="grid">
+<div class="card"><h3>Diseño</h3><p>Diseño de la experiencia virtual interactiva.</p></div>
+<div class="card"><h3>Modelado 3D</h3><p>Modelado de los elementos de la experiencia.</p></div>
+<div class="card"><h3>Programación</h3><p>Programación y personalización de la experiencia.</p></div>
+<div class="card"><h3>Instalación</h3><p>Instalación en los visores de Basso.</p></div>
+</div>
+<p class="note">No incluye los visores de realidad virtual. Los cambios de alcance se cotizan por separado.</p>
+</div></section>
+
+<section class="slide dark"><div class="s">
+<p class="eyebrow">Antecedentes</p>
+<h2>Ya lo hice para Savencia Argentina</h2>
+<div class="row">
+<div class="col">
+<p>Experiencia de realidad virtual presentada en la Semana de la Calidad del LabED, en noviembre de 2026. Con la misma estructura, un menú de inicio y dos salas, el usuario identifica y corrige incumplimientos de BPM.</p>
+<p>Además, trabajo con Basso desde mayo de 2026 en CARDFMEA.</p>
+</div>
+<div class="gif" id="gif-savencia">GIF: experiencia de Savencia</div>
+</div>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Equipo de trabajo</p>
+<h2>Un equipo de tres personas</h2>
+<p>El proyecto lo desarrollo yo, Austin Ham, junto con dos personas más que se suman al equipo.</p>
+<div class="cards">
+<div class="stage"><p class="big">3</p><h3>Personas</h3><p>Trabajan en el relevamiento, el diseño, la producción, las pruebas de uso y la instalación en los visores de Basso.</p></div>
+<div class="stage"><p class="big">8</p><h3>Semanas</h3><p>El equipo permite cumplir el plazo y sostener la calidad de la experiencia desarrollada para Savencia.</p></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="s">
+<p class="eyebrow">Tiempo de desarrollo</p>
+<h2>8 semanas: 7 de producción y 1 de entrega</h2>
+<div class="cards">
+<div class="stage"><p class="big">2</p><h3>Etapa 1 · semanas</h3><p>Relevamiento y diseño de la experiencia.</p></div>
+<div class="stage"><p class="big">5</p><h3>Etapa 2 · semanas</h3><p>Modelado 3D, diseño de interfaz, programación y pruebas de uso.</p></div>
+<div class="stage"><p class="big">1</p><h3>Etapa 3 · semana</h3><p>Pruebas de montaje, instalación y entrega.</p></div>
+</div>
+</div></section>
+
+<section class="slide accent"><div class="s">
+<p class="eyebrow">Costo de desarrollo</p>
+<div class="row">
+<div class="col">
+<h1>$5.000.000</h1>
+<p>Cinco millones de pesos.</p>
+<p>Forma de pago: 40% al inicio del proyecto, 30% al fin de la etapa 2 y 30% al fin de la etapa 3.</p>
+<p>Cotización válida por 10 días a partir de la emisión.</p>
+</div>
+<div class="col">
+<table>
+<tr><th>Rubro</th><th class="amount">Monto</th></tr>
+<tr><td>Diseño y relevamiento</td><td class="amount">$700.000</td></tr>
+<tr><td>Modelado 3D</td><td class="amount">$1.500.000</td></tr>
+<tr><td>Programación y personalización</td><td class="amount">$2.300.000</td></tr>
+<tr><td>Pruebas, instalación y entrega</td><td class="amount">$500.000</td></tr>
+<tr class="total"><td>Total</td><td class="amount">$5.000.000</td></tr>
+</table>
+</div>
+</div>
+</div></section>
+
+</div>
+<div id="ui"><button id="prev" aria-label="Anterior">←</button><span id="count">1 / 11</span><button id="next" aria-label="Siguiente">→</button></div>
+<script>
+// Para poner un GIF: reemplazá el texto del recuadro por <img src="gifs/archivo.gif" alt="...">
+const deck=document.getElementById('deck'),slides=[...deck.children],count=document.getElementById('count');
+function fit(){document.documentElement.style.setProperty('--k',Math.min(innerWidth/1920,innerHeight/1080))}
+function cur(){return Math.round(deck.scrollLeft/deck.clientWidth)}
+function go(i){i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}
+fit();addEventListener('resize',()=>{fit();slides[cur()].scrollIntoView({inline:'start',block:'nearest'})});
+deck.addEventListener('scroll',()=>{count.textContent=(cur()+1)+' / '+slides.length});
+document.getElementById('prev').onclick=()=>go(cur()-1);
+document.getElementById('next').onclick=()=>go(cur()+1);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur()+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur()-1)}});
+</script>
+</body>
+</html>
