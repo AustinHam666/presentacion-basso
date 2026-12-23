@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Propuesta de capacitación en realidad virtual para Basso S.A.</title>
-<meta name="claude:search" content="Presentación web de una propuesta de capacitación en realidad virtual para visores Meta Quest. Dieciséis diapositivas que se recorren con flechas o botones: propósito, valor agregado, beneficios, otras empresas, alcance, menú de inicio, actividades de ejemplo, equipo, tiempos y costo y referencias. Estilo industrial en rojo, blanco y gris oscuro.">
+<meta name="claude:search" content="Presentación web de una propuesta de capacitación en realidad virtual para visores Meta Quest. Diecisiete diapositivas que se recorren con flechas o botones: propósito, valor agregado, beneficios, otras empresas, alcance, menú de inicio, actividades de ejemplo, equipo, tiempos y costo, recorrido virtual complementario y referencias. Estilo industrial en rojo, blanco y gris oscuro.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -57,6 +57,14 @@ tr.total td{font-weight:600;border-bottom:none}
 #ui button:hover{background:#1C1C1E}
 @media (prefers-reduced-motion:reduce){#deck{scroll-behavior:auto}}
 .gif{flex-direction:column;gap:16px}.gif svg{width:100%;height:auto;display:block}.gs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;width:100%}.gs figure{margin:0;text-align:center}.gs figcaption{font-size:22px;line-height:1.3;color:var(--soft);margin-top:4px}.tag{font-size:18px;color:#8A8A90}.flow{display:flex;flex-direction:column;gap:16px;width:100%;align-items:stretch}.flow div{background:#2A2A2E;border-top:6px solid var(--orange);border-radius:6px;padding:20px 28px;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:30px;color:#fff;text-align:left}.flow span{color:var(--orange);text-align:center;font-size:28px}
+/* Escala unificada: título 64 · subtítulo 34 · texto 30 · texto en tarjetas y notas 26 */
+h3,.card h3,.stage h3{font-size:34px}
+.card p,.card li,.note,.gs figcaption,.refs li{font-size:26px;line-height:1.4}
+.card ul{padding-left:36px}.card li{margin-bottom:10px}
+.stage p{font-size:26px}.stage .big{font-size:96px}
+.refs{font-size:26px;line-height:1.35}.refs li{margin-bottom:12px}
+.flow div{font-size:30px}
+.cards:has(.card){flex:0 0 auto}.card{padding:24px 32px}.grid{gap:24px}
 </style>
 </head>
 <body>
@@ -92,7 +100,7 @@ tr.total td{font-weight:600;border-bottom:none}
 
 <section class="slide"><div class="top"></div><div class="s">
 <p class="eyebrow">Beneficios</p>
-<h2>Qué muestran los estudios sobre la capacitación con realidad virtual</h2>
+<h2>Qué muestran los estudios</h2>
 <div class="cards"><div class="stage"><p class="big">4×</p><h3>Más rápido</h3><p>Completar la capacitación frente al aula (PwC, 2020).</p></div><div class="stage"><p class="big">4×</p><h3>Más concentración</h3><p>Frente al e-learning; 1,5× frente al aula (PwC, 2020).</p></div><div class="stage"><p class="big">40 %</p><h3>Más confianza</h3><p>Para aplicar lo aprendido, frente al aula (PwC, 2020).</p></div></div>
 <p class="note">El estudio de PwC es sobre habilidades blandas, no seguridad industrial: indica una tendencia, no un resultado esperable para Basso. Con 3.000 participantes el costo fue 52 % menor que el del aula; con grupos chicos no necesariamente se da. Un estudio de 200 participantes (Qawqzeh et al., 2025) halló mejores resultados en seguridad ocupacional, con limitaciones que sus autores señalan.</p>
 <div class="foot">BASSO S.A.</div></div></section>
@@ -106,7 +114,7 @@ tr.total td{font-weight:600;border-bottom:none}
 
 <section class="slide"><div class="top"></div><div class="s">
 <p class="eyebrow">Alcance del proyecto</p>
-<h2>Una experiencia de realidad virtual dirigida a un área de Basso</h2>
+<h2>Una experiencia dirigida a un área de Basso</h2>
 <p>Diseño de una experiencia interactiva para visores Meta Quest, por ejemplo para seguridad o ambiente. En dos partes se muestran incumplimientos y el personal debe identificarlos y corregirlos dentro del tiempo elegido.</p>
 <div class="cards">
 <div class="card"><h3>Menú de inicio</h3><p>Pedestal, botón de inicio, selector de tiempo y tutorial.</p></div>
@@ -239,14 +247,22 @@ tr.total td{font-weight:600;border-bottom:none}
 </div>
 <div class="foot">BASSO S.A.</div></div></section>
 
+<section class="slide dark"><div class="top"></div><div class="s">
+<p class="eyebrow">Propuesta complementaria</p>
+<h2>Un recorrido virtual para presentar a Basso</h2>
+<p>La misma tecnología puede mostrar la empresa en eventos, ferias, visitas de clientes u otras oportunidades: quienes se ponen el visor conocen sus instalaciones, procesos y productos sin salir del lugar del evento.</p>
+<div class="cards"><div class="card"><h3>Qué mostraría</h3><p>Los sectores, procesos y productos que Basso elija, con las fotos, los modelos 3D y el logo que entregue.</p></div><div class="card"><h3>Cómo se usaría</h3><p>En un puesto de evento con visores Meta Quest, con menú de inicio y reinicio automático para el siguiente visitante.</p></div><div class="card"><h3>Qué habría que sumar</h3><p>Una forma de moverse por el entorno: la capacitación se hace de pie en un punto fijo, sin desplazamiento.</p></div></div>
+<p class="note">Es una idea a evaluar con Basso: no está incluida en el alcance ni en el costo de esta propuesta, y se define y cotiza por separado. No se promete ningún resultado comercial.</p>
+<div class="foot">BASSO S.A.</div></div></section>
+
 <section class="slide"><div class="top"></div><div class="s">
 <p class="eyebrow">Referencias</p>
 <h2>Fuentes citadas</h2>
-<ul style="font-size:24px;line-height:1.35"><li style="margin-bottom:10px">Ámbito. (2024, 12 de noviembre). <i>Inteligencia artificial y realidad virtual: el futuro de la seguridad laboral</i>. ambito.com</li><li style="margin-bottom:10px">Boeing. (2026). <i>Virtual reality makes aerospace painting safer</i>. boeing.com</li><li style="margin-bottom:10px">CNN Money. (2017, 15 de agosto). <i>UPS is training drivers with virtual reality</i>. money.cnn.com</li><li style="margin-bottom:10px">Elonce. (2026, 12 de noviembre). <i>Capacitaciones de seguridad laboral con realidad virtual</i>. elonce.com</li><li style="margin-bottom:10px">PwC. (2020). <i>PwC's study into the effectiveness of VR for soft skills training</i>. pwc.co.uk</li><li style="margin-bottom:10px">Qawqzeh, Y. et al. (2025). <i>Scientific Reports, 15</i>, 28930. doi.org/10.1038/s41598-025-14173-y</li><li style="margin-bottom:10px">Sastre Heer, F. y Geor, A. E. (2026). <i>Virtual reality platform with AI assistance… nuclear research reactors</i>. 55 JAIIO, SADIO</li><li style="margin-bottom:10px">Walmart. (2018, 20 de septiembre). <i>How VR is transforming the way we train associates</i>. corporate.walmart.com</li></ul>
+<ul class="refs"><li>Ámbito. (2024, 12 de noviembre). <i>Inteligencia artificial y realidad virtual: el futuro de la seguridad laboral</i>. ambito.com</li><li>Boeing. (2026). <i>Virtual reality makes aerospace painting safer</i>. boeing.com</li><li>CNN Money. (2017, 15 de agosto). <i>UPS is training drivers with virtual reality</i>. money.cnn.com</li><li>Elonce. (2026, 12 de noviembre). <i>Capacitaciones de seguridad laboral con realidad virtual</i>. elonce.com</li><li>PwC. (2020). <i>PwC's study into the effectiveness of VR for soft skills training</i>. pwc.co.uk</li><li>Qawqzeh, Y. et al. (2025). <i>Scientific Reports, 15</i>, 28930. doi.org/10.1038/s41598-025-14173-y</li><li>Sastre Heer, F. y Geor, A. E. (2026). <i>Virtual reality platform with AI assistance… nuclear research reactors</i>. 55 JAIIO, SADIO</li><li>Walmart. (2018, 20 de septiembre). <i>How VR is transforming the way we train associates</i>. corporate.walmart.com</li></ul>
 <div class="foot">BASSO S.A.</div></div></section>
 
 </div>
-<div id="ui"><button id="prev" aria-label="Anterior">←</button><span id="count">1 / 16</span><button id="next" aria-label="Siguiente">→</button></div>
+<div id="ui"><button id="prev" aria-label="Anterior">←</button><span id="count">1 / 17</span><button id="next" aria-label="Siguiente">→</button></div>
 <script>
 
 // Esquemas animados (se reemplazan solos si existe gifs/<nombre>.gif)
